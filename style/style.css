@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+#Navber{
+    display: flex;               
+    justify-content: space-between; 
+    align-items: center;          
+    padding: 14px 60px;
+    background-color: #FFFFFF;
+    max-width: 1600px;
+}
+.menu-section{
+    display: flex;                  
+    gap: 32px;                    
+    list-style-type: none;
+   
+            
+}
+.menu-section a{
+text-decoration: none;
+font-size: 16px;
+font-weight: medium;
+ color: black;
+
+
+
+}
+
+.Nav-button{
+background-color: #469165;
+color:#FFFFFF;
+padding: 16px 12px;
+font-size: 16px;  
+cursor: pointer;
+border-radius: 4px;
+border: none;
+font-weight: semi bold;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
